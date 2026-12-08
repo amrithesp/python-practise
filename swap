@@ -1,0 +1,6 @@
+num1=23
+num2=34
+num1, num2 = num2, num1
+
+print(f"num1 have {num1}")
+print(f"num2 have {num2}")
